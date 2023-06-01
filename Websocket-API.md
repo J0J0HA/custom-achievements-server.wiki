@@ -8,6 +8,7 @@
 | ---------- | ------- |
 | `4100`     | Assertion failed |
 | `4101`     | The server does not support the protocol version requested by the client |
+| `4102`     | The client received a message from the server that it could not process. |
 
 ### `42XX` - Bad Request
 
