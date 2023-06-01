@@ -1,1 +1,3 @@
-Welcome to the custom-achievements-server wiki!
+# custom-achievements-server
+
+The wiki is under construction.

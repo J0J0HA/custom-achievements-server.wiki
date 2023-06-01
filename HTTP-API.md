@@ -1,8 +1,10 @@
 # HTTP API
 
 ## Request user achievements and stats
+
 **Request**: `GET /user/<username>.json`  
 **Response**:
+
 ```json
 {
   "username": "admin",
