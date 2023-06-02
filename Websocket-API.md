@@ -9,6 +9,8 @@
 | `4100`     | Assertion Failed | It could not be ensured the server and the client understand each other correctly. |
 | `4101`     | Protocol Version Mismatch | The server does not support the protocol version requested by the client |
 | `4102`     | Unknown Message | The client received a message from the server that it could not process. |
+| `4103`     | Handshake Interrupted | The client sent a message while the server was still verifying account data. |
+| `4103`     | Reconnect | The client reconnects. |
 
 ### `42XX`
 
