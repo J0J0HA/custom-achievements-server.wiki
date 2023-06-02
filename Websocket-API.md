@@ -2,7 +2,7 @@
 
 ## Error Codes
 
-### `41XX` - Assert
+### `41XX`
 
 | Error Code | Name | Meaning |
 | ---------- | ---- | ------- |
@@ -10,7 +10,7 @@
 | `4101`     | Protocol Version Mismatch | The server does not support the protocol version requested by the client |
 | `4102`     | Unknown Message | The client received a message from the server that it could not process. |
 
-### `42XX` - Bad Request
+### `42XX`
 
 | Error Code | Name | Meaning |
 | ---------- | ---- | ------- |
@@ -18,13 +18,13 @@
 | `4201`     | Missing Credentials | No login data was recieved by the server. |
 | `4202`     | Unknown User | User does not exist or is anonymous |
 
-### `43XX` - Server Error
+### `43XX`
 
 | Error Code | Name | Meaning |
 | ---------- | ---- | ------- |
 | `4300`     | Server Error | The server could not correctly process the request |
 
-### `44XX` - Database Error
+### `44XX`
 
 | Error Code | Name | Meaning |
 | ---------- | ---- | ------- |
